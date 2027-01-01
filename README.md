@@ -1,37 +1,40 @@
-# BIOGEO — Dmitry Petrov
+# BIOGEO / SAHEL
 
-**Biogeographer · GIS specialist · Cartographer**
+<sub>DMITRY PETROV　·　BIOGEOGRAPHY / CARTOGRAPHY / GIS</sub>
 
-I develop GIS workflows and maps focused on Senegal and the Sahel, with particular interests in spatial accessibility, environmental change, agriculture and fisheries. BIOGEO is my independent research and cartography project.
+I'm a biogeographer with a background in surveying. I'm studying the Sahel through maps and open data, with the intention of continuing this work in the field.
 
-**[Visit BIOGEO →](https://biogeosite-next.vercel.app/)**
+For me, a map is a starting point for understanding a place.
 
-## Selected research
-
-| Study area | Topic |
-| --- | --- |
-| Dakar & Thiès, Senegal | Healthcare accessibility using E2SFCA |
-| Nouakchott, Mauritania | Sand and exposed surfaces near urban infrastructure |
-| Niamey, Niger | Water access and spatial priority |
-| Senegal | Agroecological suitability for peanut cultivation |
-| Senegal EEZ | Fishing activity and environmental indicators |
-
-## Tools and interests
-
-QGIS · Python · GeoPandas · OSMnx · NetworkX · Rasterio · GDAL · OpenStreetMap · Remote sensing · WebGIS
-
-I enjoy discussing methods, data quality and the geography behind the maps. I am interested in connecting with researchers, geographers, developers and creators working in West Africa.
-
-### Open geospatial data
-
-[Senegal GIS Data](https://github.com/vt1hoy/senegal_gis_data) — geospatial data catalogue.
+**[Portfolio ↗](https://biogeosite-next.vercel.app/)**　　　 [Senegal GIS data ↗](https://github.com/vt1hoy/senegal_gis_data)
 
 ---
 
-## En français
+### Studies / Études
 
-Je suis biogéographe, cartographe et spécialiste des systèmes d'information géographique (SIG). Je développe BIOGEO, un projet indépendant consacré à l'analyse spatiale et à la cartographie du Sénégal et du Sahel.
+**01　DAKAR · THIÈS**  
+[Healthcare accessibility](https://github.com/vt1hoy/dakar-healthcare-access-e2sfca) · How far can people walk to reach medical care?
 
-Mes travaux portent notamment sur l'accessibilité aux soins et à l'eau, l'environnement urbain, l'agriculture et la pêche. Je souhaite échanger avec des spécialistes des SIG, des chercheurs et des créateurs de la région, découvrir leurs travaux et envisager des projets communs.
+**02　NOUAKCHOTT · N'DJAMENA**  
+[Sand & bare surfaces](https://github.com/vt1hoy/sand-pressure-nouakchott-ndjamena) · Where do exposed surfaces meet the city?
 
-**[Découvrir BIOGEO](https://biogeosite-next.vercel.app/)**
+**03　NIAMEY · MIRRIAH**  
+[Water access](https://github.com/vt1hoy/water-access-niamey-mirriah) · Where should access to water be investigated first?
+
+**04　SENEGAL · BELARUS**  
+[Agricultural suitability](https://github.com/vt1hoy/agri-suitability-senegal-belarus) · Where are the conditions favourable for growing crops?
+
+**05　MALI · ALEPPO**  
+[Conflict geography](https://github.com/vt1hoy/conflict-hotspots-mali-aleppo) · Where did recorded conflict events concentrate?
+
+These are exploratory studies, not field-validated assessments. The repositories contain the maps, methods and limitations.
+
+<sub>QGIS / PYTHON / EARTH OBSERVATION / OPENSTREETMAP / WEBGIS</sub>
+
+---
+
+### Correspondance
+
+Je suis biogéographe et cartographe. Je m'intéresse aux paysages du Sahel, à l'accès aux ressources, à l'agriculture et à la pêche.
+
+Si vous travaillez sur ces territoires, j'aimerais découvrir vos travaux et échanger avec vous.
